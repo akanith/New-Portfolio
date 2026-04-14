@@ -1,0 +1,16 @@
+# Netlify Configuration
+# This file automates your deployment settings.
+
+[build]
+  # The directory where your Next.js app lives
+  base = "portfolio"
+  
+  # The command to build your project
+  command = "npm run build"
+  
+  # The directory that Netlify will serve (Next.js default)
+  publish = ".next"
+
+[[plugins]]
+  # Automatically optimizes your Next.js site for Netlify
+  package = "@netlify/plugin-nextjs"
